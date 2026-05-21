@@ -183,6 +183,9 @@ network:
       addresses:
         - $IPV4_ADDR
         - $IPV6_ADDR
+      routes:
+        - to: 192.168.7.0/24
+          via: 192.168.12.101
 EOF
 
 chmod 600 /etc/netplan/01-network-manager-all.yaml
